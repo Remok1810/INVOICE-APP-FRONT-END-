@@ -1,0 +1,28 @@
+/* Dark gradient background */
+.home-bg {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Buttons hover */
+.btn-light {
+  color: #333;
+  background-color: #fff;
+  transition: transform 0.2s;
+}
+
+.btn-light:hover {
+  transform: scale(1.05);
+  background-color: #f0f0f0;
+}

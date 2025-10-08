@@ -1,0 +1,55 @@
+/* Global dark background */
+body, .app-bg {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Card hover effect */
+.card-hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Buttons for magic theme */
+.btn-light, .btn-primary, .btn-success, .btn-dark {
+  transition: all 0.3s;
+}
+
+.btn-light:hover, .btn-primary:hover, .btn-success:hover, .btn-dark:hover {
+  transform: scale(1.05);
+}
+
+/* Table styling */
+.table {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.table thead {
+  background-color: rgba(39, 174, 96, 0.8); /* green for headers, can change per table */
+  color: #fff;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Alerts styling */
+.alert {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Responsive font sizes */
+@media (max-width: 768px) {
+  .fs-3 { font-size: 1.75rem; }
+  .fs-5 { font-size: 1.25rem; }
+}
